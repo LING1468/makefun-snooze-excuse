@@ -17,3 +17,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line: everyone has left a film before the ending and
+# felt cheated, so asking the alarm to wait for the credits
+# borrows that feeling for a dream. Five more minutes is the
+# exact snooze bargain, and "please" keeps it a negotiation
+# with the alarm rather than a complaint about it.
